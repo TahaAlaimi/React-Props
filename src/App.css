@@ -1,38 +1,79 @@
+/* App container */
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background: linear-gradient(to bottom, #1b1464, #2e3c8e); /* UEFA blue gradient */
   min-height: 100vh;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+}
+
+/* Header */
+.App-header {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  font-size: calc(12px + 2vmin);
+  margin-bottom: 30px;
 }
 
+/* Player cards container */
+.player-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Card styling */
+.card {
+  width: 260px; /* uniform width */
+  background-color: #ffffff; /* clean white card */
+  color: #1b1464; /* dark UEFA blue text */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Player image inside card */
+.card img {
+  width: 100%;
+  height: 250px; /* uniform height */
+  object-fit: cover; /* crop to fit nicely */
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* Card body */
+.card-body {
+  padding: 15px;
+}
+
+/* Player name */
+.card-title {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* Player info */
+.card-text {
+  font-size: 0.9rem;
+  margin: 3px 0;
+}
+
+/* Link styling if needed */
 .App-link {
-  color: #61dafb;
+  color: #ffd700; /* golden accent */
+  text-decoration: none;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.App-link:hover {
+  text-decoration: underline;
 }
